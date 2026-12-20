@@ -1,0 +1,33 @@
+@page { size: Letter; }
+body { margin:0; font: 12.5pt/1.42 Arial, sans-serif; color:#152634 }
+article { break-before:page }
+article:first-child { break-before:auto }
+h1,h2,h3 { break-after:avoid; line-height:1.16; margin:.75em 0 .4em }
+h1 { border-top:6px solid; padding-top:10px; font: bold 23pt Georgia; margin-top:0 }
+h2 { font-size:16pt; border-bottom:1px solid #789; padding-bottom:4px }
+h3 { font-size:14pt }
+p { margin:.6em 0; orphans:3; widows:3 }
+strong { color:#103857 }
+table { border-collapse:collapse; margin:10px 0; font-size:12pt }
+td,th { border:1px solid #536779; padding:4px 8px }
+th,blockquote { background:#edf1f4 }
+blockquote { padding:4px 14px; margin:10px 0; border-left:3px solid }
+pre, code { font: 11pt/1.22 Consolas, monospace; white-space:pre-wrap }
+pre,table,svg,figure,.task,.sheet { break-inside:avoid; max-width:100% }
+.space { margin-bottom:12px; break-inside:avoid }
+.space div { height:30px; border-bottom:1px solid #a1afbd }
+.guide { font-size:11.5pt }
+.guide p { break-inside:avoid }
+.topic { display:block; break-inside:avoid; border-bottom:1px dotted #8795a1; padding:5px 68px 5px 0; font-size:11pt; color:inherit; text-decoration:none }
+svg { display:block }
+a { overflow-wrap:anywhere }
+#A04 table { width:100% }
+#A04 th, #A04 td { padding:6px; min-width:30px }
+#A04 table:first-of-type th:last-child { width:42% }
+#A02 table { line-height:1.2 }
+#A02 td:first-child { white-space:nowrap }
+#A02 td { padding:3px 6px }
+#A05 { font-size:12pt; line-height:1.25 }
+#A05 p { margin:.4em 0 }
+#A05 .space div { height:25px }
+#P01 td { height:26px }

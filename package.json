@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node publish.js",
+    "web": "node publish.js --web",
+    "test:web": "npm run web && node web.test.js",
+    "package": "npm run web && node package.js",
+    "test:package": "node package.test.js"
+  },
+  "devDependencies": { "electron": "45.8.2" },
+  "dependencies": { "marked": "17.0.6", "playwright-core": "1.57.0" }
+}
